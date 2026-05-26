@@ -1,4 +1,81 @@
-# 🐳 DockerForge — AI-Powered Dockerfile Generator
+# DockerForge
+
+DockerForge is a DevOps-based project designed to simplify containerized application deployment using Docker technologies.
+
+## Features
+
+- Docker containerization
+- Easy application deployment
+- Scalable architecture
+- DevOps workflow integration
+- Lightweight and efficient setup
+
+## Tech Stack
+
+- Docker
+- Linux
+- Shell Scripting
+- DevOps Tools
+- Git & GitHub
+
+## Project Structure
+
+```bash
+dockerforge/
+├── Dockerfile
+├── docker-compose.yml
+├── app/
+├── scripts/
+├── README.md
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ThokalaYashwanth/dockerforge.git
+```
+
+Navigate to project directory:
+
+```bash
+cd dockerforge
+```
+
+Build Docker container:
+
+```bash
+docker build -t dockerforge .
+```
+
+Run container:
+
+```bash
+docker run -p 3000:3000 dockerforge
+```
+
+## Usage
+
+This project helps developers:
+- Learn Docker fundamentals
+- Understand container deployment
+- Practice DevOps workflows
+- Build scalable environments
+
+## Future Improvements
+
+- Kubernetes integration
+- CI/CD pipeline setup
+- Cloud deployment support
+- Monitoring and logging
+
+## Author
+
+**Yashwanth**
+
+GitHub:
+https://github.com/ThokalaYashwanth# 🐳 DockerForge — AI-Powered Dockerfile Generator
 
 > Paste a GitHub URL. Get a working Dockerfile. DockerForge clones the repo,
 > analyses the stack, asks **Gemini 1.5 Flash** to write a Dockerfile, builds it,
